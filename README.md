@@ -3,8 +3,18 @@
 ## Setup
 ```bash
 pip install typer rich httpx python-dotenv
-cp llm_cli/.env.example .env
-# .env mein GEMINI_API_KEY daalo
+# Create a .env file in the repo root
+# Example for Groq AI:
+# API_PROVIDER=groq
+# API_URL=https://api.groq.com/openai/v1/chat/completions
+# GROQ_API_KEY=your_groq_api_key
+# MODEL_NAME=llama-3.1-mini
+#
+# Example for xAI / Grok:
+# API_PROVIDER=xai
+# API_URL=https://api.x.ai/v1/chat/completions
+# GROK_API_KEY=your_xai_api_key
+# MODEL_NAME=grok-3-mini
 ```
 
 ## Commands
